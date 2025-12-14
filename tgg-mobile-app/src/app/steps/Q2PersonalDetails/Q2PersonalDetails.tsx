@@ -39,7 +39,7 @@ export default function Q2PersonalDetails() {
 
     if (d < 1 || d > 31) return 'Invalid day';
     if (m < 1 || m > 12) return 'Invalid month';
-    if (y < 1900 || y > new Date().getFullYear() - 18) return 'Must be 18 or older';
+    if (y > new Date().getFullYear() - 18) return 'Must be 18 or older';
 
     return null;
   };
