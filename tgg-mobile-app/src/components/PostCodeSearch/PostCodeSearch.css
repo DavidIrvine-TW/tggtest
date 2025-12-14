@@ -1,0 +1,66 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .postcode-search {
+    @apply flex flex-col gap-[10px] w-[343px];
+  }
+
+  .postcode-search-expanded {
+    @apply flex flex-col gap-[15px] w-[343px];
+  }
+
+  .postcode-search-label {
+    @apply text-[16px] leading-[24px] text-pcp-text;
+  }
+
+  .postcode-search-row {
+    @apply flex gap-[10px] items-center;
+  }
+
+  .postcode-search-input {
+    @apply w-[197px] h-[50px];
+    @apply bg-pcp-input-bg;
+    @apply border-none rounded-[2px];
+    @apply px-[16px];
+    @apply text-[16px] text-pcp-text uppercase;
+  }
+
+  .postcode-search-input::placeholder {
+    @apply text-pcp-grey-light normal-case;
+  }
+
+  .postcode-search-button {
+    @apply flex-1 h-[35px] rounded-full;
+    @apply text-white font-medium text-[15px];
+    @apply cursor-pointer border-none;
+  }
+
+  .postcode-search-button-active {
+    @apply bg-pcp-red;
+  }
+
+  .postcode-search-button-disabled {
+    @apply bg-pcp-grey cursor-not-allowed;
+  }
+
+  .postcode-search-address-fields {
+    @apply flex flex-col gap-[10px];
+  }
+
+  .postcode-search-helper {
+    @apply text-[14px] leading-[24px] text-pcp-text-80;
+  }
+
+  .postcode-search-input-error {
+    border: 2px solid var(--color-pcp-red);
+  }
+
+  .postcode-search-field-wrapper {
+    @apply flex flex-col gap-[5px];
+  }
+
+  .postcode-search-error {
+    @apply text-[14px];
+    color: var(--color-pcp-red);
+  }
+}

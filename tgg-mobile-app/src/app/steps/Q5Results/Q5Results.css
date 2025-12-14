@@ -1,0 +1,275 @@
+@reference "../../../app/globals.css";
+
+@layer components {
+  .q5-page {
+    @apply flex flex-col items-center w-full bg-white;
+  }
+
+  .q5-header {
+    @apply w-full;
+  }
+
+  .q5-main {
+    @apply flex flex-col gap-[40px] items-center w-full mt-[15px];
+  }
+
+  /* Success Section */
+  .q5-success-section {
+    @apply flex flex-col gap-[20px] items-center w-[343px];
+  }
+
+  .q5-success-header {
+    @apply flex flex-col gap-[5px] w-full;
+  }
+
+  .q5-success-title-row {
+    @apply flex items-start gap-[5px];
+  }
+
+  .q5-success-title {
+    @apply flex-1;
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q5-success-emoji {
+    @apply text-[40px];
+  }
+
+  .q5-success-label {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text);
+  }
+
+  .q5-success-value {
+    font-size: var(--font-size-h1);
+    line-height: var(--line-height-h1);
+    font-weight: 600;
+    color: var(--color-pcp-green);
+  }
+
+  /* Next Steps Section */
+  .q5-next-steps {
+    @apply flex flex-col gap-[20px] items-center w-[343px];
+  }
+
+  .q5-next-steps-header {
+    @apply flex items-end gap-[112px] w-full;
+  }
+
+  .q5-next-steps-title {
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q5-courmacs-logo {
+    @apply w-[84px] h-auto;
+  }
+
+  .q5-next-steps-text {
+    @apply w-full;
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .q5-next-steps-video-hint {
+    @apply w-full;
+    font-size: var(--font-size-mini);
+    line-height: var(--line-height-mini);
+    color: var(--color-pcp-text);
+  }
+
+  /* Video Placeholder */
+  .q5-video {
+    @apply relative w-[343px] h-[187px] rounded-[8px] overflow-hidden;
+    background: var(--color-pcp-courmacs-purple);
+  }
+
+  .q5-video-overlay {
+    @apply absolute inset-0 bg-black/60 flex items-center justify-center;
+  }
+
+  .q5-video-play {
+    @apply w-[46px] h-[46px];
+  }
+
+  .q5-video-badge {
+    @apply absolute top-[8px] left-[8px];
+  }
+
+  .q5-video-badge-inner {
+    @apply w-[44px] h-[19px] bg-white/20 flex items-center justify-center text-[6px] text-white rounded;
+  }
+
+  .q5-video-content {
+    @apply absolute top-[55px] left-[15px];
+  }
+
+  .q5-video-label {
+    @apply bg-white px-[3px] py-[1px] text-[12px] rounded;
+    color: var(--color-pcp-courmacs-purple);
+  }
+
+  .q5-video-title {
+    @apply text-white text-[16px] mt-[3px];
+  }
+
+  /* Help Section */
+  .q5-help-section {
+    @apply flex flex-col gap-[15px] w-full;
+  }
+
+  .q5-help-title {
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q5-help-text {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .q5-whatsapp-btn {
+    @apply flex items-center justify-center gap-[10px] w-full h-[56px] rounded-[8px] text-white text-[18px] border-none cursor-pointer;
+    background: #1dd06d;
+    border: 2px solid #1dd06d;
+    font-family: 'Comfortaa', sans-serif;
+  }
+
+  .q5-whatsapp-btn strong {
+    @apply font-bold;
+  }
+
+  .q5-whatsapp-icon {
+    @apply w-[28px] h-[29px];
+  }
+
+  /* Review Section */
+  .q5-review-section {
+    @apply flex flex-col gap-[20px] items-center w-full;
+  }
+
+  .q5-review-header {
+    @apply flex flex-col gap-[15px] w-[343px];
+  }
+
+  .q5-review-title {
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q5-review-text {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .q5-review-box {
+    @apply flex flex-col gap-[20px] items-center rounded-[2px] py-[25px] w-[343px];
+    border: 1px solid var(--color-pcp-grey);
+  }
+
+  .q5-review-prompt {
+    @apply text-[20px] text-center capitalize;
+    color: var(--color-pcp-text);
+  }
+
+  /* Speed Up Section */
+  .q5-speed-section {
+    @apply flex flex-col gap-[20px] items-center w-[343px];
+  }
+
+  .q5-speed-header {
+    @apply flex items-start justify-between w-full;
+  }
+
+  .q5-speed-content {
+    @apply flex flex-col gap-[10px];
+  }
+
+  .q5-speed-title {
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q5-speed-text {
+    @apply w-[239px];
+    font-size: var(--font-size-body-sm);
+    line-height: var(--line-height-body-sm);
+    color: var(--color-pcp-text);
+  }
+
+  .q5-speed-icon {
+    @apply w-[76px] h-[61px];
+  }
+
+  .q5-speed-actions {
+    @apply flex flex-col gap-[25px] w-full;
+  }
+
+  .q5-upload-btn {
+    @apply flex items-center justify-center gap-[10px] w-full h-[50px] rounded-[7px] font-medium;
+    background: var(--color-pcp-upload-bg);
+    border: 1px dashed var(--color-pcp-upload-border);
+    color: var(--color-pcp-text);
+  }
+
+  .q5-upload-icon {
+    @apply w-[22px] h-[22px];
+  }
+
+  /* Checkmarks */
+  .q5-checkmarks {
+    @apply flex flex-col gap-[30px] w-full;
+  }
+
+  .q5-checkmark-item {
+    @apply flex items-start gap-[15px];
+  }
+
+  .q5-checkmark-icon {
+    @apply w-[16px] h-[19px] shrink-0;
+  }
+
+  .q5-checkmark-text {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text);
+  }
+
+  /* Legal Section */
+  .q5-legal-section {
+    @apply flex flex-col gap-[15px] w-full;
+  }
+
+  .q5-legal-title {
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q5-legal-list {
+    @apply list-disc pl-[18px];
+    font-size: var(--font-size-mini);
+    line-height: var(--line-height-mini);
+    color: var(--color-pcp-text);
+  }
+
+  .q5-legal-item {
+    @apply mb-[10px];
+  }
+}

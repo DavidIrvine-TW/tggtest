@@ -1,0 +1,73 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .agreements-found {
+    @apply flex flex-col gap-[10px] w-[343px];
+  }
+
+  .agreements-found-header {
+    @apply flex items-center justify-between h-[50px] px-[15px] py-[10px];
+    @apply border border-pcp-text-80 rounded-[2px];
+    @apply cursor-pointer bg-white;
+  }
+
+  .agreements-found-title {
+    @apply text-[15px] text-pcp-text-80 leading-[24px];
+    font-family: 'TikTok Sans', sans-serif;
+  }
+
+  .agreements-found-count {
+    @apply font-bold;
+  }
+
+  .agreements-found-arrow {
+    @apply w-[10px] h-[6px] text-pcp-text transition-transform;
+  }
+
+  .agreements-found-arrow-open {
+    @apply rotate-180;
+  }
+
+  .agreements-found-content {
+    @apply flex flex-col gap-[16px];
+  }
+
+  /* Agreement Card */
+  .agreement-card {
+    @apply flex flex-col w-full;
+  }
+
+  .agreement-card-header {
+    @apply flex gap-[10px] items-center px-[8px] py-[4px];
+    @apply bg-pcp-text rounded-t-[4px];
+  }
+
+  .agreement-card-reg {
+    @apply px-[10px] py-[5px] bg-pcp-reg-yellow rounded-[4px];
+    @apply text-[9px] font-bold text-pcp-text leading-[15px];
+    font-family: 'Charles Wright', sans-serif;
+  }
+
+  .agreement-card-content {
+    @apply flex items-center justify-between px-[10px] py-[4px];
+    @apply bg-[#F1F1F2] rounded-b-[4px];
+  }
+
+  .agreement-card-info {
+    @apply flex flex-col;
+  }
+
+  .agreement-card-lender {
+    @apply text-[12px] font-bold text-pcp-text leading-[22px];
+    font-family: 'TikTok Sans', sans-serif;
+  }
+
+  .agreement-card-date {
+    @apply text-[12px] text-pcp-text leading-[22px];
+    font-family: 'TikTok Sans', sans-serif;
+  }
+
+  .agreement-card-image {
+    @apply object-cover;
+  }
+}

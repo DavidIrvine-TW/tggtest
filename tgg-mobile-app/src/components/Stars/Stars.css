@@ -1,0 +1,31 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .stars-container {
+    @apply flex flex-col gap-[10px];
+  }
+
+  .stars-label {
+    @apply text-[16px] leading-[24px] text-pcp-text;
+  }
+
+  .stars-row {
+    @apply flex gap-[8px];
+  }
+
+  .stars-star {
+    @apply w-[32px] h-[32px] cursor-pointer transition-transform;
+  }
+
+  .stars-star:hover {
+    @apply scale-110;
+  }
+
+  .stars-star-filled {
+    @apply text-pcp-yellow;
+  }
+
+  .stars-star-empty {
+    @apply text-pcp-grey;
+  }
+}

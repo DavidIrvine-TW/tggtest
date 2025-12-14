@@ -1,0 +1,451 @@
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+@import "tailwindcss";
+
+
+/* Charles Wright font for UK reg plates */
+@font-face {
+  font-family: 'Charles Wright';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Arial Black'), local('Impact');
+}
+
+/* Design Tokens via CSS Theme */
+@theme inline {
+  /* Colors */
+  --color-pcp-red: #ff004f;
+  --color-pcp-yellow: #ffcc00;
+  --color-pcp-red-glow: rgba(255, 0, 79, 0.3);
+  --color-pcp-green: #14d567;
+  --color-pcp-blue: #00f2ea;
+  --color-pcp-text: #161823;
+  --color-pcp-text-80: rgba(22, 24, 35, 0.8);
+  --color-pcp-grey: #b8b8be;
+  --color-pcp-grey-light: #83848a;
+  --color-pcp-input-bg: #f1f1f2;
+  --color-pcp-input-bg-alt: #f4f4f4;
+  --color-pcp-white: #ffffff;
+  --color-pcp-black: #000000;
+  --color-pcp-upload-bg: #cdf8f6;
+  --color-pcp-upload-border: #00f2ea;
+  --color-pcp-reg-blue: #0036a0;
+  --color-pcp-reg-yellow: #fcb50e;
+  --color-pcp-lender-header: #054d85;
+  --color-pcp-courmacs-purple: #4e2278;
+  --color-pcp-whatsapp: #1dd06d;
+
+  /* Font Family */
+  --font-sans: 'TikTok Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --font-reg: 'Charles Wright', 'Arial Black', Impact, sans-serif;
+
+  /* Font Sizes */
+  --font-size-h1: 32px;
+  --font-size-h2: 24px;
+  --font-size-body: 16px;
+  --font-size-body-sm: 14px;
+  --font-size-mini: 12px;
+  --font-size-tiny: 11px;
+  --font-size-xs: 10px;
+  --font-size-cta: 18px;
+  --font-size-reg: 41.333px;
+
+  /* Line Heights */
+  --line-height-h1: 38px;
+  --line-height-body: 24px;
+  --line-height-mini: 22px;
+  --line-height-tiny: 20px;
+  --line-height-cta: 18.119px;
+
+  /* Spacing */
+  --spacing-container: 16px;
+  --spacing-section: 20px;
+  --spacing-card: 15px;
+  --spacing-input: 10px;
+
+  /* Border Radius */
+  --radius-button: 7px;
+  --radius-card: 8px;
+  --radius-input: 2px;
+  --radius-label: 10px;
+  --radius-checkbox: 12px;
+
+  /* Sizes */
+  --size-input-height: 50px;
+  --size-cta-width: 343px;
+  --size-viewport: 375px;
+}
+
+/* Global Resets */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--color-pcp-text);
+  background: var(--color-pcp-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobile Viewport Container */
+.mobile-viewport {
+  width: 375px;
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--color-pcp-white);
+}
+
+/* Typography Classes */
+@layer components {
+  .text-h1 {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: var(--font-size-h1);
+    line-height: var(--line-height-h1);
+    color: var(--color-pcp-text);
+  }
+
+  .text-h2 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: var(--font-size-h2);
+    line-height: 100%;
+    color: var(--color-pcp-text);
+  }
+
+  .text-body {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text);
+  }
+
+  .text-body-80 {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .text-mini {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--font-size-mini);
+    line-height: var(--line-height-mini);
+    color: var(--color-pcp-text-80);
+  }
+
+  .text-tiny {
+    font-family: var(--font-sans);
+    font-weight: 300;
+    font-size: var(--font-size-tiny);
+    line-height: var(--line-height-tiny);
+    color: var(--color-pcp-text);
+  }
+
+  .text-banner {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--font-size-tiny);
+    line-height: 15px;
+    color: var(--color-pcp-text-80);
+  }
+
+  /* CTA Button Styles */
+  .cta-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: var(--size-cta-width);
+    height: var(--size-input-height);
+    border-radius: var(--radius-button);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: var(--font-size-cta);
+    line-height: var(--line-height-cta);
+    color: var(--color-pcp-white);
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+  }
+
+  .cta-button-active {
+    background: var(--color-pcp-red);
+    box-shadow: 0px 0px 0px 4px var(--color-pcp-red-glow);
+  }
+
+  .cta-button-active:hover {
+    filter: brightness(1.1);
+  }
+
+  .cta-button-disabled {
+    background: var(--color-pcp-grey);
+    cursor: not-allowed;
+  }
+
+  .cta-button-green {
+    background: var(--color-pcp-green);
+    box-shadow: 0px 0px 0px 4px rgba(20, 213, 103, 0.3);
+  }
+
+  /* Input Field Styles */
+  .input-field {
+    width: 100%;
+    height: var(--size-input-height);
+    background: var(--color-pcp-input-bg);
+    border: none;
+    border-radius: var(--radius-input);
+    padding: 0 16px;
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--font-size-body);
+    color: var(--color-pcp-text);
+  }
+
+  .input-field::placeholder {
+    color: var(--color-pcp-grey-light);
+  }
+
+  .input-field:focus {
+    outline: 2px solid var(--color-pcp-text-80);
+    outline-offset: -2px;
+  }
+
+  /* Section Container */
+  .section-container {
+    width: var(--size-cta-width);
+    margin: 0 auto;
+  }
+
+  /* Line Separator */
+  .line-separator {
+    width: var(--size-cta-width);
+    height: 1px;
+    background: var(--color-pcp-text-80);
+    opacity: 0.2;
+  }
+
+  /* Header Styles */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    height: 50px;
+    width: 100%;
+    background: var(--color-pcp-black);
+  }
+
+  /* Top Banner Styles */
+  .top-banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    height: 34px;
+    width: 100%;
+    padding-top: 8px;
+  }
+
+  /* Footer Styles */
+  .footer-policies {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: var(--color-pcp-black);
+    width: 100%;
+  }
+
+  .footer-link {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--font-size-xs);
+    color: var(--color-pcp-white);
+    text-decoration: underline;
+    text-align: center;
+  }
+
+  /* Form Label */
+  .form-label {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text);
+  }
+
+  /* UK Registration Plate */
+  .reg-plate {
+    display: flex;
+    width: 327px;
+    height: 66px;
+    border: 1.736px solid var(--color-pcp-black);
+    border-radius: 7.464px;
+    overflow: hidden;
+  }
+
+  .reg-plate-blue {
+    width: 40px;
+    background: var(--color-pcp-reg-blue);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4px;
+  }
+
+  .reg-plate-yellow {
+    flex: 1;
+    background: var(--color-pcp-reg-yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .reg-plate-text {
+    font-family: var(--font-reg);
+    font-weight: 700;
+    font-size: var(--font-size-reg);
+    line-height: 68.889px;
+    color: var(--color-pcp-text);
+    text-align: center;
+  }
+
+  /* Trust Section */
+  .trust-section {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    align-items: center;
+  }
+
+  /* Lender Card */
+  .lender-card {
+    display: flex;
+    flex-direction: column;
+    width: 297px;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .lender-card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 8px;
+    background: var(--color-pcp-lender-header);
+  }
+
+  .lender-card-body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 10px;
+    background: var(--color-pcp-input-bg-alt);
+  }
+
+  .reg-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5.11px 10.219px;
+    background: var(--color-pcp-reg-yellow);
+    border-radius: 4.088px;
+    font-family: var(--font-reg);
+    font-weight: 700;
+    font-size: 9.197px;
+    line-height: 15.329px;
+    color: var(--color-pcp-text-80);
+  }
+
+  /* Checkbox */
+  .checkbox {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #626366;
+    border-radius: var(--radius-checkbox);
+    background: var(--color-pcp-white);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .checkbox.selected {
+    background: var(--color-pcp-green);
+    border-color: var(--color-pcp-green);
+  }
+
+  /* Star Rating */
+  .star {
+    width: 46px;
+    height: 46px;
+    cursor: pointer;
+  }
+
+  .star-selected {
+    fill: #ffd700;
+  }
+
+  .star-unselected {
+    fill: #e0e0e0;
+  }
+
+  /* Upload Button */
+  .upload-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    height: 67px;
+    background: var(--color-pcp-upload-bg);
+    border: 1.643px solid var(--color-pcp-upload-border);
+    border-radius: var(--radius-card);
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 15px;
+    color: #01928d;
+    cursor: pointer;
+  }
+
+  /* WhatsApp Button */
+  .whatsapp-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    height: 56px;
+    background: var(--color-pcp-whatsapp);
+    border: 2px solid var(--color-pcp-whatsapp);
+    border-radius: var(--radius-card);
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--color-pcp-white);
+    cursor: pointer;
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  .content-width {
+    width: var(--size-cta-width);
+  }
+
+  .center-x {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

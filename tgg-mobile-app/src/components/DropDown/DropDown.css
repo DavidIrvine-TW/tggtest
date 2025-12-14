@@ -1,0 +1,46 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .dropdown {
+    @apply relative w-[88px];
+  }
+
+  .dropdown-trigger {
+    @apply flex items-center justify-between w-full h-[50px] px-[16px];
+    @apply bg-pcp-input-bg rounded-[2px];
+    @apply cursor-pointer;
+  }
+
+  .dropdown-trigger-text {
+    @apply text-[16px] leading-[24px] text-pcp-text;
+  }
+
+  .dropdown-trigger-placeholder {
+    @apply text-pcp-grey-light;
+  }
+
+  .dropdown-arrow {
+    @apply w-[10px] h-[6px] text-pcp-text transition-transform;
+  }
+
+  .dropdown-arrow-open {
+    @apply rotate-180;
+  }
+
+  .dropdown-menu {
+    @apply absolute top-full left-0 w-full;
+    @apply bg-white border border-pcp-text-80 rounded-[2px];
+    @apply z-10 mt-[2px];
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  }
+
+  .dropdown-option {
+    @apply w-full px-[16px] py-[12px];
+    @apply text-left text-[16px] leading-[24px] text-pcp-text;
+    @apply cursor-pointer border-none bg-transparent;
+  }
+
+  .dropdown-option:hover {
+    @apply bg-pcp-input-bg;
+  }
+}

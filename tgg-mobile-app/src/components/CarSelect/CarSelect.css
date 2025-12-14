@@ -1,0 +1,43 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .car-select {
+    @apply flex items-center gap-[15px] p-[15px] bg-white rounded-[8px];
+    @apply w-[343px];
+  }
+
+  .car-select-checkbox {
+    @apply w-[24px] h-[24px] rounded-[4px];
+    @apply flex items-center justify-center;
+    @apply border-2 border-pcp-text-80 cursor-pointer;
+    @apply transition-all duration-150;
+  }
+
+  .car-select-checkbox-checked {
+    @apply bg-pcp-green border-pcp-green;
+  }
+
+  .car-select-checkbox-icon {
+    @apply w-[14px] h-[14px] text-white;
+  }
+
+  .car-select-image {
+    @apply w-[60px] h-[40px] object-contain;
+  }
+
+  .car-select-info {
+    @apply flex flex-col gap-[2px] flex-1;
+  }
+
+  .car-select-name {
+    @apply text-[16px] font-medium text-pcp-text leading-tight;
+  }
+
+  .car-select-lender {
+    @apply text-[12px] text-pcp-text-80 leading-tight;
+  }
+
+  .car-select-value {
+    @apply text-[16px] font-semibold text-pcp-green text-right;
+  }
+}

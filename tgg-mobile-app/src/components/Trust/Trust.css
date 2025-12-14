@@ -1,0 +1,71 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .trust-section {
+    @apply flex flex-col gap-[13px] items-center;
+  }
+
+  .trust-top {
+    @apply flex flex-col gap-[15px] items-center pt-[10px] pb-[15px] w-[343px] rounded-t-[8px];
+  }
+
+  .trust-badges {
+    @apply flex items-end gap-[25px];
+  }
+
+  .trust-trustpilot {
+    @apply flex flex-col gap-[5.232px];
+  }
+
+  .trust-trustpilot-logo {
+    @apply w-[47.4px] h-[11.511px];
+  }
+
+  .trust-trustpilot-stars-container {
+    @apply flex items-center gap-[5.232px];
+  }
+
+  .trust-trustpilot-stars {
+    @apply flex;
+  }
+
+  .trust-trustpilot-star {
+    @apply w-[14.798px] h-[14.798px];
+  }
+
+  .trust-trustpilot-rating {
+    @apply text-[5px] text-pcp-text-80;
+  }
+
+  .trust-ssl {
+    @apply w-[75px] h-[21px];
+  }
+
+  .trust-claim-value {
+    @apply text-center text-[24px] font-medium text-pcp-text leading-normal w-full;
+  }
+
+  .trust-claim-amount {
+    @apply font-extrabold;
+  }
+
+  .trust-checks {
+    @apply flex flex-col gap-[23px] pt-0 pb-[10px] px-[24px] w-[343px] rounded-b-[8px];
+  }
+
+  .trust-check-item {
+    @apply flex items-center gap-[15px];
+  }
+
+  .trust-check-icon {
+    @apply w-[16px] h-[15px];
+  }
+
+  .trust-check-text {
+    @apply text-[16px] leading-[24px] text-pcp-text;
+  }
+
+  .trust-check-bold {
+    @apply font-bold;
+  }
+}

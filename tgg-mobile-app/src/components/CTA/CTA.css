@@ -1,0 +1,42 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .cta-button {
+    @apply flex items-center justify-center gap-[14px];
+    @apply w-[343px] h-[50px];
+    @apply rounded-[7px];
+    @apply text-[18px] leading-[18.119px] font-medium text-white;
+    @apply cursor-pointer border-none;
+    @apply transition-all duration-200 ease-in-out;
+  }
+
+  .cta-button-active {
+    @apply bg-pcp-red;
+    box-shadow: 0px 0px 0px 4px rgba(255, 0, 79, 0.3);
+  }
+
+  .cta-button-active:hover {
+    filter: brightness(1.1);
+  }
+
+  .cta-button-disabled {
+    @apply bg-pcp-grey cursor-not-allowed;
+  }
+
+  .cta-button-green {
+    @apply bg-pcp-green;
+    box-shadow: 0px 0px 0px 4px rgba(20, 213, 103, 0.3);
+  }
+
+  .cta-button-no-shadow {
+    box-shadow: none;
+  }
+
+  .cta-icon {
+    @apply w-[17px] h-[17px];
+  }
+
+  .cta-arrow {
+    @apply w-[7px] h-[12.444px] text-white;
+  }
+}

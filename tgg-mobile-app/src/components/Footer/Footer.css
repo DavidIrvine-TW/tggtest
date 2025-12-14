@@ -1,0 +1,43 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .footer {
+    @apply bg-white flex flex-col gap-[20px] w-full;
+  }
+
+  .footer-content {
+    @apply flex flex-col gap-[20px] pb-[20px] pl-[20px] pr-0 pt-0;
+  }
+
+  .footer-sra-logo {
+    @apply w-[96px] h-[50.424px] bg-gray-100 flex items-center justify-center text-[8px] text-gray-500 rounded;
+  }
+
+  .footer-legal-text {
+    @apply w-[341px] text-[11px] leading-[20px] font-light text-pcp-text;
+  }
+
+  .footer-legal-text p {
+    @apply mb-4;
+  }
+
+  .footer-legal-text p:last-child {
+    @apply mb-0;
+  }
+
+  .footer-legal-heading {
+    @apply font-semibold text-pcp-text;
+  }
+
+  .footer-legal-link {
+    @apply underline text-pcp-text;
+  }
+
+  .footer-policies {
+    @apply flex gap-[15px] p-[20px] bg-black w-full;
+  }
+
+  .footer-policy-link {
+    @apply text-[10px] text-white underline text-center;
+  }
+}

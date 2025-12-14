@@ -1,0 +1,86 @@
+@reference "../../../app/globals.css";
+
+@layer components {
+  .q3-title-section {
+    @apply flex items-end justify-between w-[343px];
+  }
+
+  .q3-title-content {
+    @apply flex flex-col gap-[5px] w-[234px];
+  }
+
+  .q3-title {
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q3-subtitle {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .q3-title-icon {
+    @apply object-contain;
+  }
+
+  .q3-input-section {
+    @apply flex flex-col gap-[10px] w-[343px];
+  }
+
+  .q3-input-label {
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q3-input-hint {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .q3-input-wrapper {
+    @apply relative;
+  }
+
+  .q3-input {
+    @apply w-full pl-[16px] pr-[90px] h-[50px] rounded-[2px];
+    background: var(--color-pcp-input-bg);
+    font-size: var(--font-size-body);
+    color: var(--color-pcp-text);
+  }
+
+  .q3-input::placeholder {
+    color: var(--color-pcp-grey);
+  }
+
+  .q3-input-error {
+    border: 2px solid var(--color-pcp-red);
+  }
+
+  .q3-error-message {
+    @apply text-[14px] mt-[-5px];
+    color: var(--color-pcp-red);
+  }
+
+  .q3-input-ssl {
+    @apply absolute right-[10px] top-1/2 -translate-y-1/2;
+  }
+
+  .q3-disclaimer {
+    @apply w-[343px];
+    font-size: var(--font-size-mini);
+    line-height: var(--line-height-mini);
+    color: var(--color-pcp-text);
+  }
+
+  .q3-disclaimer-powered {
+    @apply mt-[10px];
+    font-size: 10px;
+    color: var(--color-pcp-grey-light);
+  }
+}

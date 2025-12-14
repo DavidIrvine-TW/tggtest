@@ -1,0 +1,43 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .header {
+    @apply flex items-center justify-center gap-[65px] h-[50px] w-full bg-black;
+  }
+
+  .header-logo-button {
+    @apply bg-transparent border-none p-0 cursor-pointer;
+  }
+
+  .header-logo {
+    @apply w-[116px] h-[30px];
+  }
+
+  .header-badges {
+    @apply flex items-end justify-between w-[160px];
+  }
+
+  .header-trustpilot {
+    @apply flex flex-col gap-[3.823px];
+  }
+
+  .header-trustpilot-logo {
+    @apply w-[34.632px] h-[8.411px];
+  }
+
+  .header-trustpilot-stars {
+    @apply flex items-center gap-[3.823px];
+  }
+
+  .header-trustpilot-star {
+    @apply w-[10.812px] h-[10.812px];
+  }
+
+  .header-trustpilot-rating {
+    @apply text-white text-[6px];
+  }
+
+  .header-ssl {
+    @apply w-[75px] h-[21px];
+  }
+}

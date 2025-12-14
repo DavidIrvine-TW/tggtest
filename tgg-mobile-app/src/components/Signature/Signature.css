@@ -1,0 +1,48 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .signature-container {
+    @apply flex flex-col gap-[15px] w-[343px];
+  }
+
+  .signature-title {
+    @apply text-[16px] leading-[24px] text-pcp-text;
+  }
+
+  .signature-title-name {
+    @apply font-semibold;
+  }
+
+  .signature-canvas-wrapper {
+    @apply relative w-[343px] h-[150px] bg-white rounded-[8px] border border-pcp-text-80;
+    overflow: hidden;
+  }
+
+  .signature-canvas {
+    @apply w-full h-full;
+    touch-action: none;
+  }
+
+  .signature-placeholder {
+    @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2;
+    @apply text-[14px] text-pcp-grey pointer-events-none;
+  }
+
+  .signature-clear {
+    @apply absolute top-[8px] right-[8px];
+    @apply text-[12px] text-pcp-red underline cursor-pointer;
+    @apply bg-transparent border-none;
+  }
+
+  .signature-info {
+    @apply flex flex-col gap-[5px];
+  }
+
+  .signature-info-text {
+    @apply text-[12px] leading-[18px] text-pcp-text-80;
+  }
+
+  .signature-info-bold {
+    @apply font-semibold;
+  }
+}

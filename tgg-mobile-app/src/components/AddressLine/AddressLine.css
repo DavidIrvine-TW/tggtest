@@ -1,0 +1,27 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .address-line-input {
+    @apply w-[343px] h-[50px];
+    @apply bg-pcp-input-bg;
+    @apply border-none rounded-[2px];
+    @apply px-[16px];
+    @apply text-[16px] text-pcp-text;
+  }
+
+  .address-line-input::placeholder {
+    @apply text-pcp-grey-light;
+  }
+
+  .address-line-input:focus {
+    @apply outline outline-2 outline-pcp-text-80 -outline-offset-2;
+  }
+
+  .address-line-input-active {
+    @apply outline outline-2 outline-pcp-text-80 -outline-offset-2;
+  }
+
+  .address-line-input-error {
+    @apply outline outline-2 outline-red-500 -outline-offset-2;
+  }
+}

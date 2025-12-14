@@ -1,0 +1,39 @@
+@reference "../../../app/globals.css";
+
+@layer components {
+  .q1-title-section {
+    @apply flex flex-col gap-[10px] items-center w-[343px];
+  }
+
+  .q1-title {
+    @apply w-full;
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q1-subtitle {
+    @apply w-full;
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .q1-icon {
+    @apply w-[60px] h-[60px] my-[10px];
+  }
+
+  .q1-form-section {
+    @apply flex flex-col gap-[15px];
+  }
+
+  .q1-postcode-section {
+    @apply flex flex-col gap-[5px];
+  }
+
+  .q1-error-message {
+    @apply text-[14px];
+    color: var(--color-pcp-red);
+  }
+}

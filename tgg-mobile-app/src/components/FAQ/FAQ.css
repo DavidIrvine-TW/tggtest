@@ -1,0 +1,41 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .faq-section {
+    @apply w-full bg-white flex flex-col gap-[30px] items-center py-[20px] pb-[40px] px-0;
+  }
+
+  .faq-title {
+    @apply font-semibold text-[24px] leading-[100%] text-pcp-text w-[325px];
+    font-family: 'TikTok Sans', sans-serif;
+  }
+
+  .faq-list {
+    @apply flex flex-col gap-[20px] items-center w-[325px];
+  }
+
+  .faq-item {
+    @apply flex flex-col gap-[10px] items-end w-full;
+  }
+
+  .faq-question-button {
+    @apply flex gap-[11px] items-start w-full cursor-pointer p-0 bg-transparent border-none text-left;
+  }
+
+  .faq-toggle-icon {
+    @apply text-[24px] leading-[24px] text-pcp-text w-[12px] shrink-0;
+    font-family: 'TikTok Sans', sans-serif;
+  }
+
+  .faq-question-text {
+    @apply text-[16px] leading-[24px] text-pcp-text w-[294px];
+    font-family: 'TikTok Sans', sans-serif;
+    font-weight: 400;
+  }
+
+  .faq-answer {
+    @apply text-[12px] leading-[22px] text-pcp-text-80 w-[302px];
+    font-family: 'TikTok Sans', sans-serif;
+    font-weight: 400;
+  }
+}

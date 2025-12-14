@@ -1,0 +1,7 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .line-separator {
+    @apply w-[343px] h-[1px] bg-pcp-text-80 opacity-20;
+  }
+}

@@ -1,0 +1,64 @@
+@reference "../../../app/globals.css";
+
+@layer components {
+  .q2-title-section {
+    @apply flex flex-col gap-[10px] items-center w-[343px];
+  }
+
+  .q2-title {
+    @apply w-full;
+    font-size: var(--font-size-h2);
+    line-height: var(--line-height-h2);
+    font-weight: 600;
+    color: var(--color-pcp-text);
+  }
+
+  .q2-subtitle {
+    @apply w-full;
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text-80);
+  }
+
+  .q2-form {
+    @apply flex flex-col gap-[15px] w-[343px];
+  }
+
+  .q2-dob-section {
+    @apply flex flex-col gap-[10px];
+  }
+
+  .q2-dob-label {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text);
+  }
+
+  .q2-dob-inputs {
+    @apply flex gap-[21px] justify-center;
+  }
+
+  .q2-dob-input {
+    @apply w-[100px] text-center h-[50px] rounded-[2px];
+    background: var(--color-pcp-input-bg);
+    font-size: var(--font-size-body);
+    color: var(--color-pcp-text);
+  }
+
+  .q2-dob-input::placeholder {
+    color: var(--color-pcp-grey);
+  }
+
+  .q2-dob-input-error {
+    border: 2px solid var(--color-pcp-red);
+  }
+
+  .q2-field-wrapper {
+    @apply flex flex-col gap-[5px];
+  }
+
+  .q2-error-message {
+    @apply text-[14px];
+    color: var(--color-pcp-red);
+  }
+}

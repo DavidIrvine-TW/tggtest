@@ -1,0 +1,14 @@
+@reference "../../../app/globals.css";
+
+@layer components {
+  .q4-statistic {
+    @apply w-[343px];
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    color: var(--color-pcp-text);
+  }
+
+  .q4-statistic-highlight {
+    @apply font-bold;
+  }
+}

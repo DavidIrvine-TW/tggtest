@@ -1,0 +1,15 @@
+@reference "../../app/globals.css";
+
+@layer components {
+  .step-layout {
+    @apply flex flex-col items-center w-full bg-white;
+  }
+
+  .step-layout-header {
+    @apply w-full;
+  }
+
+  .step-layout-main {
+    @apply flex flex-col gap-[40px] items-center w-full mt-[15px];
+  }
+}
